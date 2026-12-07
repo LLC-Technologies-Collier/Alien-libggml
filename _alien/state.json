@@ -1,0 +1,48 @@
+{
+   "args" : [
+      "root",
+      "_alien",
+      "meta_prop",
+      {}
+   ],
+   "install" : {
+      "download_rule" : "warn",
+      "mm" : {
+         "distname" : "Alien-GGML"
+      },
+      "old" : {
+         "prefix" : "/usr/local/google/home/cjac/perl5/lib/perl5/x86_64-linux-gnu-thread-multi/auto/share/dist/Alien-GGML",
+         "runtime" : {
+            "alien_build_version" : "2.88",
+            "cflags" : " ",
+            "cflags_static" : " ",
+            "install_type" : "system",
+            "legacy" : {
+               "finished_installing" : 1,
+               "install_type" : "system",
+               "name" : "ggml",
+               "original_prefix" : "/usr/local/google/home/cjac/perl5/lib/perl5/x86_64-linux-gnu-thread-multi/auto/share/dist/Alien-GGML",
+               "version" : "0.28.0"
+            },
+            "libs" : "-lggml  -lggml-base",
+            "libs_static" : "-lggml ",
+            "perl_module_version" : "0.001",
+            "prefix" : "/usr/local/google/home/cjac/perl5/lib/perl5/x86_64-linux-gnu-thread-multi/auto/share/dist/Alien-GGML",
+            "version" : "0.28.0"
+         }
+      },
+      "patch" : null,
+      "root" : "/usr/local/google/home/cjac/src/github/c9h/PDL/Alien-GGML/_alien",
+      "stage" : "/usr/local/google/home/cjac/src/github/c9h/PDL/Alien-GGML/blib/lib/auto/share/dist/Alien-GGML",
+      "system_probe_class" : "Alien::Build::Plugin::PkgConfig::CommandLine",
+      "system_probe_instance_id" : "63982ac84aafba2d3f70480656b341ff6b6effff"
+   },
+   "plugin_instance" : {},
+   "runtime" : {
+      "alien_build_version" : "2.88",
+      "install_type" : "system",
+      "legacy" : {
+         "name" : "ggml"
+      }
+   }
+}
