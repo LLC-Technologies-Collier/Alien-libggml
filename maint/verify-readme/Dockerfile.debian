@@ -1,6 +1,6 @@
 FROM debian:sid
 ENV DEBIAN_FRONTEND=noninteractive
-RUN apt-get update && apt-get install -y perl cpanminus pkg-config libalien-build-perl gcc g++ make cmake  libggml-dev\
+RUN apt-get update && apt-get install -y perl cpanminus pkg-config libalien-build-perl gcc g++ make cmake  libggml-dev libcrypt-dev\
  && rm -rf /var/lib/apt/lists/*
 WORKDIR /src/Alien-GGML
 COPY PDL/Alien-GGML/ .

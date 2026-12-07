@@ -12,7 +12,7 @@ Locate or provide GGML tensor library for Perl.
 #### Debian / Ubuntu (`apt`)
 ```bash
 sudo apt-get update
-sudo apt-get install -y perl cpanminus pkg-config libalien-build-perl gcc g++ make cmake
+sudo apt-get install -y perl cpanminus pkg-config libalien-build-perl gcc g++ make cmake libcrypt-dev
 ```
 
 #### RHEL / Rocky Linux / Fedora (`dnf`)
