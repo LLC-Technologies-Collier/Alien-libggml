@@ -20,7 +20,6 @@ WriteMakefile($abmm->mm_args(
     },
     BUILD_REQUIRES => {
         'Alien::Build::MM' => '0.32',
-        'Alien::cmake3'    => '0.02',
     },
     TEST_REQUIRES => {
         'Test::More'  => '0.88',
