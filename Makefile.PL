@@ -7,11 +7,11 @@ use Alien::Build::MM;
 my $abmm = Alien::Build::MM->new;
 
 WriteMakefile($abmm->mm_args(
-    NAME               => 'Alien::GGML',
-    DISTNAME           => 'Alien-GGML',
+    NAME               => 'Alien::libggml',
+    DISTNAME           => 'Alien-libggml',
     AUTHOR             => q{C.J. Collier <cjac@google.com>},
-    VERSION_FROM       => 'lib/Alien/GGML.pm',
-    ABSTRACT_FROM      => 'lib/Alien/GGML.pm',
+    VERSION_FROM       => 'lib/Alien/libggml.pm',
+    ABSTRACT_FROM      => 'lib/Alien/libggml.pm',
     LICENSE            => 'perl_5',
     MIN_PERL_VERSION   => '5.010',
     CONFIGURE_REQUIRES => {
@@ -34,15 +34,15 @@ WriteMakefile($abmm->mm_args(
         resources   => {
             repository => {
                 type => 'git',
-                url  => 'https://github.com/PDLPorters/Alien-GGML.git',
-                web  => 'https://github.com/PDLPorters/Alien-GGML',
+                url  => 'https://github.com/PDLPorters/Alien-libggml.git',
+                web  => 'https://github.com/PDLPorters/Alien-libggml',
             },
             bugtracker => {
-                web => 'https://github.com/PDLPorters/Alien-GGML/issues',
+                web => 'https://github.com/PDLPorters/Alien-libggml/issues',
             },
         },
     },
-    clean => { FILES => 'Alien-GGML-* _alien' },
+    clean => { FILES => 'Alien-libggml-* _alien' },
 ));
 
 sub MY::postamble {
