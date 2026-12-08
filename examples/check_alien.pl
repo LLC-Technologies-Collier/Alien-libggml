@@ -3,15 +3,15 @@
 
 use strict;
 use warnings;
-require Alien::GGML;
+require Alien::libggml;
 
-my $install_type = Alien::GGML->install_type // 'unknown';
-my $version      = Alien::GGML->version      // 'unknown';
-my $cflags       = Alien::GGML->cflags       // '';
-my $libs         = Alien::GGML->libs         // '';
-my @dynamic_libs = Alien::GGML->dynamic_libs;
+my $install_type = Alien::libggml->install_type // 'unknown';
+my $version      = Alien::libggml->version      // 'unknown';
+my $cflags       = Alien::libggml->cflags       // '';
+my $libs         = Alien::libggml->libs         // '';
+my @dynamic_libs = Alien::libggml->dynamic_libs;
 
-print 'Alien::GGML installation details:', "\n";
+print 'Alien::libggml installation details:', "\n";
 print '  install_type : ', $install_type, "\n";
 print '  version      : ', $version,      "\n";
 print '  cflags       : ', $cflags,       "\n";
