@@ -1,6 +1,6 @@
 Revision history for Alien-libggml
 
-{{$NEXT}}
+0.005  2026-12-24
     - chore: apply PDLPorters review hygiene (tests, pdldoc_add, ndarray wording, CI)
 
 0.004  2026-12-11
